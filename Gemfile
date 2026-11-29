@@ -9,7 +9,7 @@ gem "sorbet-runtime", "~> 0.6"
 group :development, :test do
   gem "minitest", "~> 5.27"
   gem "minicrest", "~> 1.0"
-  gem "rake", "~> 13.0"
+  gem "rake", "~> 13.4"
   gem "sorbet", "~> 0.6"
   gem "tapioca", "~> 0.18"
   gem "rdoc", "~> 7.2"

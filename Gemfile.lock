@@ -33,14 +33,14 @@ GEM
     redcarpet (3.6.1)
     require-hooks (0.2.3)
     rexml (3.4.4)
-    sorbet (0.6.12935)
-      sorbet-static (= 0.6.12935)
-    sorbet-runtime (0.6.12935)
-    sorbet-static (0.6.12935-universal-darwin)
-    sorbet-static (0.6.12935-x86_64-linux)
-    sorbet-static-and-runtime (0.6.12935)
-      sorbet (= 0.6.12935)
-      sorbet-runtime (= 0.6.12935)
+    sorbet (0.6.13729)
+      sorbet-static (= 0.6.13729)
+    sorbet-runtime (0.6.13729)
+    sorbet-static (0.6.13729-universal-darwin)
+    sorbet-static (0.6.13729-x86_64-linux)
+    sorbet-static-and-runtime (0.6.13729)
+      sorbet (= 0.6.13729)
+      sorbet-runtime (= 0.6.13729)
     spoom (1.7.11)
       erubi (>= 1.10.0)
       prism (>= 0.28.0)
@@ -110,11 +110,11 @@ CHECKSUMS
   redcarpet (3.6.1) sha256=d444910e6aa55480c6bcdc0cdb057626e8a32c054c29e793fa642ba2f155f445
   require-hooks (0.2.3) sha256=224be5b4be0fd2a47cb73286c500da366704a54ec195b6627366380c950efac8
   rexml (3.4.4) sha256=19e0a2c3425dfbf2d4fc1189747bdb2f849b6c5e74180401b15734bc97b5d142
-  sorbet (0.6.12935) sha256=5620f3cc7f8997a3d34c1ae2bc88a95f2a8afaa143885d3c4af560f4d169d07e
-  sorbet-runtime (0.6.12935) sha256=fefa8eeb5d6226459df3424d04ea0301ab2cf102310972e0e106f1f1b640cbdf
-  sorbet-static (0.6.12935-universal-darwin) sha256=af0d66872aa0303df246eace0d18b7466167e7feafe3f96c32d35f500fb934e6
-  sorbet-static (0.6.12935-x86_64-linux) sha256=e4259ab2ecd552b8ddc93d15965e7ab9c3b458a42260c0f0a63d9d2064c22236
-  sorbet-static-and-runtime (0.6.12935) sha256=1d7abc842d7d91d40c9326264e4ddb31e22c05566798b12214047cca3d8957f7
+  sorbet (0.6.13729) sha256=88cf30748f6aa67b2ad80c96ca0d0f8c1316fbb7d4faa44dc8b6a8a328e9dd8d
+  sorbet-runtime (0.6.13729) sha256=96938487809ede21e6d5a52a9360243995e3a92d9aa2ce610cc741c795865892
+  sorbet-static (0.6.13729-universal-darwin) sha256=2e61aa1e2eea7a2d64b944442d7f9e56ca49300c33a0e8d8d81ea10ba89f7a10
+  sorbet-static (0.6.13729-x86_64-linux) sha256=8089f3cdf4cd445aaa9ea9008413856618616d53478f5e7e7854d7763c561158
+  sorbet-static-and-runtime (0.6.13729) sha256=9e07a79d3d9b1a4ccf77fafef23f1bf93ef8aae12ca348967dd5e3ebe9fa9926
   spoom (1.7.11) sha256=4e27384af6d3fde5aadc0287c51e6f76c0802259cbb3b6a67603bf718352f4cf
   stringio (3.2.0) sha256=c37cb2e58b4ffbd33fe5cd948c05934af997b36e0b6ca6fdf43afa234cf222e1
   tapioca (0.18.0) sha256=6e92516b055e727792c84319d4be59438345b2c11e932495a54636fc043e7dc1
